@@ -1,0 +1,94 @@
+# ===============================================================
+# 本文件用于告诉 Git 哪些文件不需要提交到仓库
+# 以下文件【需要提交】，请勿加入忽略：uv.lock、.python-version、pyproject.toml
+# Django 的 migrations/ 目录同样需要提交
+# ===============================================================
+
+# ------------------- Python -------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.pyo
+
+# ------------------- 虚拟环境（uv / venv）-------------------
+.venv/
+venv/
+env/
+ENV/
+.envs/
+.python/
+
+# ------------------- 构建与打包产物 -------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ------------------- Django -------------------
+db.sqlite3
+db.sqlite3-journal
+*.sqlite3*
+*.db
+local_settings.py
+settings_local.py
+*.mo
+
+# collectstatic 收集到的静态文件和用户上传文件
+staticfiles/
+media/
+
+# ------------------- 配置与密钥 -------------------
+.env
+.env.*
+!.env.example
+
+# ------------------- 测试 / 类型检查 / 代码质量缓存 -------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+.tox/
+.nox/
+.dmypy.json
+dmypy.json
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+nosetests.xml
+
+# ------------------- 日志与临时文件 -------------------
+logs/
+*.log
+*.orig
+*.rej
+
+# ------------------- Notebook -------------------
+.ipynb_checkpoints/
+
+# ------------------- IDE / 编辑器 -------------------
+# .idea 下 workspace.xml、shelf 等本机文件已由 .idea/.gitignore 忽略；
+# 如果希望完全不提交 IDE 配置，取消下面一行注释即可
+# .idea/
+.vscode/
+.fleet/
+.history/
+.vim/
+
+# 编辑器缓存 / 交换文件
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+# ------------------- 操作系统 -------------------
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
