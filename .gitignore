@@ -78,7 +78,7 @@ logs/
 .fleet/
 .history/
 .vim/
-
+.idea/
 # 编辑器缓存 / 交换文件
 *.swp
 *.swo
